@@ -1,0 +1,38 @@
+# --- OS / editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# --- Office temp / lock files ---
+~$*
+*.tmp
+
+# --- C build output ---
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# compiled binary (no extension)
+client
+
+# --- Additional public-repository safety ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials
+secrets/
+.aws/
+.DS_Store
+Thumbs.db
