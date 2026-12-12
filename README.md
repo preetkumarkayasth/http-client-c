@@ -1,4 +1,4 @@
-# Network Programming — HTTP Client in C (SGA 1)
+# Network Programming — HTTP Client in C 
 
 A client written in C using the **BSD sockets API**: it resolves a hostname, opens a TCP connection, sends an **HTTP GET** request and prints what the server returns. It tracks error and request-sent state and prints messages such as *HTTP GET request sent to <host>*.
 
