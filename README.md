@@ -21,4 +21,4 @@ gcc -o client client.c
 ```
 
 ---
-*Author: Preetkumar Kayasth · BSc Computer Science coursework*
+*Author: Preetkumar Kayasth*
